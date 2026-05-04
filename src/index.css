@@ -156,12 +156,31 @@ select:focus {
   padding: 0.85rem 0.95rem;
   border-radius: 18px;
   text-decoration: none;
-  color: var(--text);
+  color: #3a2a1f;
+  border: 1px solid rgba(79, 54, 32, 0.16);
+  background: rgba(248, 238, 227, 0.9);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) inset;
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.nav-link:hover {
+  transform: translateY(-1px);
+  background: rgba(241, 225, 208, 0.95);
+  border-color: rgba(141, 49, 27, 0.3);
+  color: #2f2118;
 }
 
 .nav-link.active {
-  background: rgba(255, 251, 246, 0.86);
-  box-shadow: inset 0 0 0 1px rgba(79, 54, 32, 0.08);
+  background: linear-gradient(135deg, rgba(180, 76, 43, 0.22), rgba(141, 49, 27, 0.26));
+  border-color: rgba(141, 49, 27, 0.45);
+  color: #2a1810;
+  box-shadow:
+    0 8px 22px rgba(141, 49, 27, 0.16),
+    inset 0 0 0 1px rgba(255, 250, 244, 0.4);
 }
 
 .project-summary {
